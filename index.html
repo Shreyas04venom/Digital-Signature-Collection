@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Signature Collection Form</title>
+    <meta name="description" content="Collect digital signatures for open letters">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="google-forms-container">
+        <div class="form-header-card">
+            <div class="header-accent"></div>
+            <h1 class="form-main-title">Digital Signature Collection</h1>
+            <p class="form-description">Submit your information to add your signature to our collaborative open letter
+                initiative.</p>
+            <p class="required-note"><span class="required-asterisk">*</span> Required fields</p>
+        </div>
+
+        <div class="form-question-card">
+            <label class="question-label">
+                Full Name <span class="required-asterisk">*</span>
+            </label>
+            <p class="question-help-text">Include any titles or credentials you'd like displayed</p>
+            <input type="text" id="fullName" class="form-text-input" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-question-card">
+            <label class="question-label">
+                Department <span class="required-asterisk">*</span>
+            </label>
+            <input type="text" id="department" class="form-text-input" placeholder="Enter your department" required>
+        </div>
+
+        <div class="form-question-card">
+            <label class="question-label">
+                Position <span class="required-asterisk">*</span>
+            </label>
+            <input type="text" id="position" class="form-text-input" placeholder="Enter your position" required>
+        </div>
+
+        <div class="form-submit-section">
+            <button type="button" id="submitBtn" class="submit-button">Submit</button>
+        </div>
+
+        <div class="form-footer-links">
+            <a href="#" class="footer-link">Privacy Policy</a> ·
+            <a href="#" class="footer-link">Terms</a> ·
+            <a href="#" class="footer-link">Contact</a>
+        </div>
+
+        <div id="submissionsSection" class="submissions-section" style="display: none;">
+            <h2 class="submissions-title">Collections</h2>
+            <div id="submissionsList" class="submissions-list"></div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast">
+        <span id="toastMessage"></span>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+
+</html>
